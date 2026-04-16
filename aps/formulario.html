@@ -1,0 +1,86 @@
+<!-- OBSERVAÇÕES -->
+
+<!-- div = local para colocar algo -->
+<!-- input type = entrada de diferentes de tipos de informação, podem ser text, email, date ... -->
+<!-- size = tamanho do local de input-->
+<!-- maxlenght = tamanho maximo do conteudo (letra) -->
+<!-- placeholder = exemplo meio apagado -->
+<!-- fieldset = margem ao redor -->
+<!-- legend = fica certinho para a caixa -->
+<!-- ctrl + shift + f = indentação padrão -->
+
+<form action="index.html"> <!-- se for colocar algo, ele vai rederecionar para-->
+
+    <h1><b>Informações Pessoais</b></h1>
+
+    <fieldset>
+        <legend>Cadastro do Cliente</legend>
+        <div>
+            <label for="nome">Nome:</label>
+            <input type="text" size="50" maxlength="150" placeholder="Digite o nome do cliente" id="nome">
+        </div>
+
+        <br>
+
+        <div>
+            <label for="idade">Idade:</label>
+            <input type="number" placeholder="Digite sua idade" id="idade">
+        </div>
+        <br>
+        <div>
+            <label for="endereço">Endereço:</label>
+            <input type="text" size="50" placeholder="Digite seu endereço" id="endereço">
+        </div>
+
+        <br>
+        
+        <div>
+            <label for="cidade">Cidade:</label>
+            <input type="text" placeholder="Digite sua cidade" id="cidade">
+        </div>
+
+        <br>
+        
+        <div>
+            <label for="estado">Estado:</label>
+            <input type="text" placeholder="UF" id="estado">
+        </div>
+
+        <br>
+        
+        <div>
+            <label for="CEP">CEP:</label>
+            <input type="text" maxlength="9" placeholder="XXXXX-XXX" id="CEP">
+        </div>
+
+        <br>
+
+        <div>
+            <label for="Tel">Telefone/Responsável</label>
+            <input type="number" placeholder="99 99999-9999" id="Tel">
+        </div>
+
+        <br>
+
+        <div>
+            <label for="Tel2">Telefone/Responsável</label>
+            <input type="number" placeholder="99 99999-9999" id="Tel2">
+        </div>
+
+        <br>
+
+        <div>
+            <label for="email">Email:</label>
+            <input type="email" size="50" maxlength="85" placeholder="Digite o endereço de email" id="email">
+        </div>
+
+        <br>
+
+    </fieldset>
+
+    <input type="submit" value="Enviar">
+</form>
+
+</body>
+
+</html>
